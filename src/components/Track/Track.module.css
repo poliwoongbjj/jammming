@@ -1,0 +1,81 @@
+.Track {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid rgba(256, 256, 256, 0.8);
+}
+
+.TrackAction {
+  cursor: pointer;
+  padding: .5rem;
+  font-size: 1.05rem;
+  transition: color .25s;
+  border: 0px;
+  background-color: rgba(0, 0, 0, 0);
+  color: #fff;
+}
+
+.TrackAction:hover {
+  color: rgba(265, 265, 265, .5);
+}
+
+.TrackActionAdded {
+  background-color: #4CAF50;
+  color: #fff;
+  cursor: not-allowed;
+}
+
+.TrackActionAdded:hover {
+  background-color: #4CAF50;
+  color: #fff;
+}
+
+.TrackActionRemove {
+  background-color: #f44336;
+  color: #fff;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.TrackActionRemove:hover {
+  background-color: #d32f2f;
+  color: #fff;
+}
+
+.TrackActionRemoving {
+  background-color: #ff9800;
+  animation: pulse 1s infinite;
+}
+
+.TrackActionRemoving:hover {
+  background-color: #f57c00;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+.Track .TrackInformation {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 72px;
+}
+
+.TrackInformation h3 {
+  margin-bottom: .22rem;
+}
+
+.TrackInformation p {
+  font-size: .83rem;
+  font-weight: 300;
+  color: rgba(256, 256, 256, 0.8);
+}
